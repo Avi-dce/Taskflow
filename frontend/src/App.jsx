@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback, createContext, useContext, useRef, useMemo, memo } from "react";
 
 // ─── API ──────────────────────────────────────────────────────────
-const BASE = "http://localhost:5000/api";
+const BASE = `${process.env.REACT_APP_API_URL}/api`;
 const api = async (path, method = "GET", body = null, token = null) => {
   const h = { "Content-Type": "application/json" };
   if (token) h["Authorization"] = `Bearer ${token}`;

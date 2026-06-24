@@ -203,8 +203,7 @@ Restart backend: `npm run dev`
 ### Frontend → Vercel.com
 1. In `frontend/src/App.jsx` line 4 — change:
    ```js
-   const BASE = "http://localhost:5000/api";
-   ```
+const BASE = `${process.env.REACT_APP_API_URL}/api`;   ```
    to:
    ```js
    const BASE = "https://your-render-app.onrender.com/api";
